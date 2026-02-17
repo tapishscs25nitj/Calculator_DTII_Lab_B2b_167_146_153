@@ -6,7 +6,7 @@ num = ""
 
 for ch in x:
     if ch.isdigit():
-        num += ch
+        num = num + ch
     else:
         number.append(float(num))
         operations.append(ch)
@@ -34,6 +34,7 @@ for op in bodmas:
             number.pop(i+1)
             operations.pop(i)
         else:
-            i += 1
+            i = i +  1
 
 print("Result is:", number[0])
+
